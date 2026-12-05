@@ -1,6 +1,17 @@
-# Helm
+<p align="center">
+  <img src="docs/logo.svg" width="64" height="64" alt="" />
+</p>
 
-A lightweight control plane for your servers. Think OliveTin plus the useful 10% of Webmin, with a friendlier UI in the ·modern look (Orbital / Atrium / Debrief).
+<h1 align="center">Helm</h1>
+
+<p align="center">
+  A lightweight control plane for your servers.<br />
+  Think OliveTin plus the useful 10% of Webmin, with a friendlier UI in the ·modern look (Orbital / Atrium / Debrief).
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/overview.png" alt="Helm: saved actions as one-click tiles" />
+</p>
 
 ```
  Browser ──HTTPS──▶  Helm hub (server.py)            helm-agent (agent.py) on each server
@@ -18,6 +29,24 @@ A lightweight control plane for your servers. Think OliveTin plus the useful 10%
 - **Console**: run anything on the selected server; *Save as action* sends it to the editor.
 - **History**: every run and file edit, with where, who, how long, and the full output.
 - **Pretty / Raw output**: any output Helm recognizes gets a *Pretty* view with meters, cards and tables: `df` (used vs free per mount), `free` (used / cache / free), `uptime` and `top` (load as a share of the server's CPUs, CPU and memory bars), and column output such as `ps`, `ss` or `docker ps` (with bars for % columns). One click switches back to the raw terminal output, and Helm remembers your choice.
+
+
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/servers.png" alt="Servers: every managed machine with live CPU, memory and disk" /></td>
+    <td><img src="docs/screenshots/output.png" alt="An action's output in the Pretty view: disk usage as meters" /></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/editor.png" alt="The script editor with parameters, icon and server tags" /></td>
+    <td><img src="docs/screenshots/history.png" alt="History: every run, where and how long" /></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/servers-light.png" alt="Servers in the light theme" /></td>
+    <td align="center"><img src="docs/screenshots/phone.png" alt="Actions on a phone" width="260" /></td>
+  </tr>
+</table>
 
 No dependencies: Python 3.8+ standard library and static HTML/CSS/JS. Geist fonts and Lucide icons are bundled. No build step.
 
